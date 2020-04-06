@@ -7,7 +7,6 @@ When defining a scan schedule there are a few possible options within the GUI an
 3. `Every 3rd of the month repeat every 2 months`
 
 ## Possible Options
-### Single operations
 * `Once`
 * `Every [1] hour|day|week`  -  where 1 is optional
 * `Every x hours|days|weeks`  -  where **x** is a value between 2 and 999
