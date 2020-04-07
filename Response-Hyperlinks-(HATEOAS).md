@@ -29,7 +29,7 @@ For a PowerShell module, these links are of little use and can clutter up the ou
     type            : static
     vulnerabilities : @{critical=85; moderate=90; severe=520; total=695}
 
-By default my module will remove these links from almost all output that is generated.  There are some very specific use-cases when they are needed.
+By default my module will remove these links from almost all output that is generated.  There are some very specific use-cases when they are needed.  For example, when no other output is given after a successful operation.
 
 If you feel you really do want these links, simply add a new global variable called `NexposeShowLinks` and give it a value of `$true`.
 
