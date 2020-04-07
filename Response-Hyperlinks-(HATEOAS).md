@@ -1,5 +1,3 @@
-# Response Hyperlinks (HATEOAS)
-
 Every time you request data from the API it returns a list of URI links.  The API has this to say about them:
 
 > This API follows Hypermedia as the Engine of Application State (HATEOAS) principals and is therefore hypermedia friendly. Hyperlinks are returned in the links property of any given resource and contain a fully-qualified hyperlink to the corresponding resource. The format of the hypermedia link adheres to both the {json:api} v1 "Link Object" and JSON Hyper-Schema "Link Description Object" formats.
