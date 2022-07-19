@@ -1,7 +1,12 @@
 ## The Problem:
 
-There is currently no GUI or API way of backing up the scan templates, you have to SSH into the console and manage them that way.  Not great.
-Note: all commands assume you have already SSH'd into your console.
+There is currently no GUI way of backing up the scan templates, you would normally have to SSH into the console and manage them that way.  Not great for security hardening of your console.  Using my module, you could use the `Get-NexposeScanTemplate` and `New-NexposeScanTemplate` to import and export templates instead.
+
+***
+
+_Text mostly copied from a post at [question-defense](https://web.archive.org/web/20121209065409/https://www.question-defense.com/2012/03/10/export-nexpose-scan-templates-import-nexpose-scan-templates) which no longer exists._
+
+***
 
 If you are working with multiple Nexpose vulnerability scanners it makes sense to want to generate a bunch of Nexpose Scan Templates on one Nexpose Seurity Console and distribute to a bunch of other Nexpose Security Console’s. There is not much documentation I could find on doing this so luckily it is fairly easy. Follow the instructions below to first export a Nexpose Scan Template from a Nexpose Security Console and then import a Nexpose Scan Template to another Nexpose Security Console. The scan templates are stored as XML so exporting consists of copying the XML file from the server running Nexpose to either your local machine or to another server running Nexpose.
 
@@ -30,7 +35,3 @@ All you really need to do to import a Nexpose Scan Template is copy it to the se
 `scp scan-template-_-from-nexpose.xml root@nexpose2.example.com:/opt/rapid7/nexpose/shared/scanTemplates/custom/global/`
 
 Now that the exported Nexpose Scan Template is on the new Nexpose server all you need to do is restart Nexpose and it will automatically pick up the new Scan Template.
-
-***
-
-_Text copied from a post at [question-defense](https://web.archive.org/web/20121209065409/https://www.question-defense.com/2012/03/10/export-nexpose-scan-templates-import-nexpose-scan-templates) which no longer exists._
